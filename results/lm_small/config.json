@@ -1,0 +1,26 @@
+{
+ "steps": 6000,
+ "sec_per_step": {
+  "delta": 0.3249,
+  "diag_s": 0.356,
+  "diag_sf": 0.3603,
+  "dlr1_sf": 0.4074
+ },
+ "peak_gb": {
+  "delta": 4.64,
+  "diag_s": 5.05,
+  "diag_sf": 5.25,
+  "dlr1_sf": 6.03
+ },
+ "lr": 0.004,
+ "lr_val": {
+  "0.001": 4.6928,
+  "0.002": 4.5135,
+  "0.004": 4.5031
+ },
+ "lr_on_edge": true,
+ "candidate": "diag_s",
+ "criterion_by_seed": {
+  "42": false
+ }
+}

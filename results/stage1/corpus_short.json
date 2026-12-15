@@ -1,0 +1,226 @@
+[
+ {
+  "id": "book00",
+  "kind": "book",
+  "source": "PG-19 test: Try Again by Oliver Optic @87347",
+  "chars": 16000,
+  "sha256": "b9b223c4148ba37186fc4fe3931db960820f20b7ea9eab19058ad456b72af578"
+ },
+ {
+  "id": "book01",
+  "kind": "book",
+  "source": "PG-19 test: The 'Patriotes' of '37 by Alfred D. Decelles @23039",
+  "chars": 16000,
+  "sha256": "75f2248a5ea1db3e1991ddb06c51740b1a7941be7d4027b6e4b45e0122db19bd"
+ },
+ {
+  "id": "book02",
+  "kind": "book",
+  "source": "PG-19 test: The Growth of the English Constitution by Edward A. Freeman @116151",
+  "chars": 16000,
+  "sha256": "3654c304578fb7c5539e6b708cf8e69774df4ae35f334f1b9766279da1059fee"
+ },
+ {
+  "id": "book03",
+  "kind": "book",
+  "source": "PG-19 test: Travels in Morocco Volume 2 by James Richardson @130001",
+  "chars": 16000,
+  "sha256": "d7390e113f459f7f64111cc7f45cb51cf6d4725c87b8c85cc942144113d692cd"
+ },
+ {
+  "id": "book04",
+  "kind": "book",
+  "source": "PG-19 test: Scott's Lady of the Lake by Walter Scott @61137",
+  "chars": 16000,
+  "sha256": "5f448c58defe47f1d71a544b130baaab76f841b23a5f1d398c8ab8c5534fead8"
+ },
+ {
+  "id": "book05",
+  "kind": "book",
+  "source": "PG-19 test: Caxton's Book: A Collection of Essays Poems Tales and @169351",
+  "chars": 16000,
+  "sha256": "2debb147d586e11150089d2cd94ce8bbc69e45b2353b9083cb2ed5c1d97abd1e"
+ },
+ {
+  "id": "book06",
+  "kind": "book",
+  "source": "PG-19 test: Musical Instruments by Carl Engel @22108",
+  "chars": 16000,
+  "sha256": "e24402dc61e5c5cfa6deba76d763126156ff0eb4f3897b1f45faad9c4e160989"
+ },
+ {
+  "id": "book07",
+  "kind": "book",
+  "source": "PG-19 test: The Lawton Girl by Harold Frederic @152943",
+  "chars": 16000,
+  "sha256": "3ab064786a4fe06ab8dfe74293923a2fa94e46610f02e9c340be8b1524e5e30a"
+ },
+ {
+  "id": "book08",
+  "kind": "book",
+  "source": "PG-19 test: K by Mary Roberts Rinehart @140088",
+  "chars": 16000,
+  "sha256": "6496f8f96d9b78d271355f220e107194109fe1f669f71a84a0c9a3dfdb27a22c"
+ },
+ {
+  "id": "book09",
+  "kind": "book",
+  "source": "PG-19 test: The S. W. F. Club by Caroline E. Jacobs @106968",
+  "chars": 16000,
+  "sha256": "8c8aaa4697f3e68b76e7abfcef4a1b59a671a47b02247b2dd5b2fabc176a1b91"
+ },
+ {
+  "id": "book10",
+  "kind": "book",
+  "source": "PG-19 test: Pen Pictures by B. F. Craig @27039",
+  "chars": 16000,
+  "sha256": "fa1476050f0f29678f9d49cdc990253631774b958a46e0cc86a75324b7bfb8ef"
+ },
+ {
+  "id": "book11",
+  "kind": "book",
+  "source": "PG-19 test: Memoir of Hendrick Zwaardecroon commandeur of Jaffnapatam @75566",
+  "chars": 16000,
+  "sha256": "2df5809705264536458c4aca0fb04d79c4defdfb939477747ee75fdc5066650c"
+ },
+ {
+  "id": "code00",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: _pydatetime.py",
+  "chars": 16000,
+  "sha256": "520068e07e2bbc487f3efd872531d4ca1154b3254108bbd10b176921329b1854"
+ },
+ {
+  "id": "code01",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: _pyio.py",
+  "chars": 16000,
+  "sha256": "c903a73116fdb9ec38b53bf74f894480d9afb53a781415d81554e1603c6a5435"
+ },
+ {
+  "id": "code02",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: csv.py",
+  "chars": 16000,
+  "sha256": "f8503788e68b87a21b689982bd85ee610f2a3167df3b19debcc1b37f9102ed24"
+ },
+ {
+  "id": "code03",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: enum.py",
+  "chars": 16000,
+  "sha256": "357e64a8a7a8eb2e653db657b0eab2f1276d0e4d20e4d0dc79ceea615f65f64c"
+ },
+ {
+  "id": "code04",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: imaplib.py",
+  "chars": 16000,
+  "sha256": "450011076e22bf8e0fbc01f7c32e4ff0abf32249c301bf65d509bfcad7ad0281"
+ },
+ {
+  "id": "code05",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: sunau.py",
+  "chars": 16000,
+  "sha256": "34cb4c2432c6086303feddb9b6cbeae2e358aba73634c731f727e00b4513702e"
+ },
+ {
+  "id": "code06",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: textwrap.py",
+  "chars": 16000,
+  "sha256": "862a6b701ce936deb4fe625ece3aeb4b2f5eb3c30a7449cb14d37c558e4819e9"
+ },
+ {
+  "id": "code07",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: tracemalloc.py",
+  "chars": 16000,
+  "sha256": "f47174afda8bd546a31a66fac972c794abee7cad28b71a5b3c2698eb6bc52f0d"
+ },
+ {
+  "id": "code08",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: typing.py",
+  "chars": 16000,
+  "sha256": "477d2a319d801867f4037fd0d6f6f0e023cc691bef116f908a1691039c0b5fc1"
+ },
+ {
+  "id": "code09",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: warnings.py",
+  "chars": 16000,
+  "sha256": "b9d93ba8e3fdd43a48f85f4ff2939eb862e5470985943c20c2033c5188165504"
+ },
+ {
+  "id": "phone00",
+  "kind": "phone",
+  "source": "PG-19 test: The Patrol of the Sun Dance Trail by Ralph Connor @139234 + справочник",
+  "chars": 5635,
+  "sha256": "b221e1ec288324c01be0607f5de59e9c482dfcdd0a246d28910dc587295724c0"
+ },
+ {
+  "id": "phone01",
+  "kind": "phone",
+  "source": "PG-19 test: Secret Inheritance Volume 2 of 3 by Benjamin Leopold Farjeon @102937 + справочник",
+  "chars": 5569,
+  "sha256": "8c82a474fec66c4b168bfb51ca5501a4b0a42d9798783adcc7944049c0822349"
+ },
+ {
+  "id": "phone02",
+  "kind": "phone",
+  "source": "PG-19 test: Medical Life in the Navy by Gordon Stables @68975 + справочник",
+  "chars": 5556,
+  "sha256": "dd9e02d6b37bfb40718cd5c80a2667814411c25ca432e6645b5b497c897d06f7"
+ },
+ {
+  "id": "phone03",
+  "kind": "phone",
+  "source": "PG-19 test: The Wandering Jew Book 2 by Eugene Sue @114875 + справочник",
+  "chars": 5614,
+  "sha256": "b2fe05d4af8fb1d6a2e37cc8a651efeed9d827ee773cf61e88b517a869b7a2d2"
+ },
+ {
+  "id": "phone04",
+  "kind": "phone",
+  "source": "PG-19 test: Coningsby by Benjamin Disraeli @356795 + справочник",
+  "chars": 5609,
+  "sha256": "7ee553ea1b36d2b02bc843574f6219e1947ed6e5adb325a5fd046664c09052f8"
+ },
+ {
+  "id": "phone05",
+  "kind": "phone",
+  "source": "PG-19 test: Memoirs of Marie Antoinette Queen Of France Vol. 7 @21606 + справочник",
+  "chars": 5582,
+  "sha256": "1aceb928cd616cdd8e4ea23344e62442d549a019eb343d5de9b499a1d849a60c"
+ },
+ {
+  "id": "phone06",
+  "kind": "phone",
+  "source": "PG-19 test: The Story of Pocahantas by Charles Dudley Warner @28120 + справочник",
+  "chars": 5584,
+  "sha256": "cc3cd48017fcae37635be954edd8ac303bf19265fb0d572b4e9120cac0ea4664"
+ },
+ {
+  "id": "phone07",
+  "kind": "phone",
+  "source": "PG-19 test: Scientific American Supplement No. 360 November 25 1882 by Various @81985 + справочник",
+  "chars": 5591,
+  "sha256": "ebff26c46693c2a234282d2475d727970d22d269e1a817fb25774de1c506ac7a"
+ },
+ {
+  "id": "phone08",
+  "kind": "phone",
+  "source": "PG-19 test: From Sand Hill to Pine by Bret Harte @36071 + справочник",
+  "chars": 5614,
+  "sha256": "c59a1aacb8bf883dd3cf50aaebf15de5892e2640b47f7ec243e233ce8708d4fe"
+ },
+ {
+  "id": "phone09",
+  "kind": "phone",
+  "source": "PG-19 test: Notes and Queries Number 85 June 14 1851 by Various @13939 + справочник",
+  "chars": 5592,
+  "sha256": "bd64967f45f7240a30395c9ac71528b304cc00a5369e569dfa3b624133fdd268"
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "part": "data/train-00002-of-00023-8e4dd6b70d51dfcf.parquet",
+ "books_in_part": 1244,
+ "books_excluded": 5,
+ "novel_share_median": 0.018491410002619217,
+ "novel_share_cut": 0.0036982820005238438,
+ "books": 1227,
+ "windows": 44243,
+ "tokens": 90565421,
+ "repeat": 0.22229837588896098,
+ "repeat_rare": 0.005478073137870137,
+ "repeat_rare_tokens": 496124,
+ "repeat_rare_top_book_share": 0.02207311075456942,
+ "repeat_rare_effective_books": 321.98378760327785,
+ "repeat_rare_by_pos": {
+  "0–256": 27576,
+  "256–512": 51020,
+  "512–1024": 124890,
+  "1024–1536": 140456,
+  "1536–2047": 152182
+ }
+}

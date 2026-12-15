@@ -1,0 +1,2 @@
+family,delta_lr,k1_ref,k1_limit,delta_s42,delta_s43,delta_s44,delta_to_ref_s42,delta_to_ref_s43,delta_to_ref_s44,k1,room_s42,room_s43,room_s44,room_median,k2
+common-0.6,0.003,0.011404,0.013685,0.011566,0.011574,0.011569,1.014,1.015,1.014,да,8.725,8.7,8.708,8.708,да

@@ -1,0 +1,4 @@
+setting,setting_ru,heads,room_median,room_lo,room_hi,heads_room_gt1,risk_delta_median,risk_reference_median,beta_delta_median,beta_reference_median,beta_on_edge_heads
+order,пары по порядку текста,72,0.1782,0.1353,0.2427,0.0278,0.0067600872428914965,0.03385517204939368,0.3,1.0,6
+shuffled,те же пары вперемешку,72,0.4012,0.3465,0.4965,0.1944,0.006484401431968906,0.014647758273023306,0.3,0.7,6
+positions,пары и запросы — случайные позиции текста,72,1.0071,0.9493,1.0751,0.5,0.007149936207405904,0.005915510487369937,0.3,0.5,6

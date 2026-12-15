@@ -1,0 +1,91 @@
+key,value,source,how
+truecov_frls_min_n2,-0.12517849919334795,results/icl_regression/rules_cells.csv,"rule = truecov, σ² = 0,01, без iso: минимум f_rls"
+truecov_frls_max_n2,0.1729440407079101,results/icl_regression/rules_cells.csv,то же: максимум
+truecov_frls_median_n2,0.035935701208016035,results/icl_regression/rules_cells.csv,то же: медиана по 16 семействам
+truecov_frls_min_n4,0.13544801605357315,results/icl_regression/rules_cells.csv,"rule = truecov, σ² = 0,01, без iso: минимум f_rls"
+truecov_frls_max_n4,0.42919898796590433,results/icl_regression/rules_cells.csv,то же: максимум
+truecov_frls_median_n4,0.3031025465362176,results/icl_regression/rules_cells.csv,то же: медиана по 16 семействам
+truecov_frls_min_n10,0.2172532236610855,results/icl_regression/rules_cells.csv,"rule = truecov, σ² = 0,01, без iso: минимум f_rls"
+truecov_frls_max_n10,0.6371879782402139,results/icl_regression/rules_cells.csv,то же: максимум
+truecov_frls_median_n10,0.5071989512037742,results/icl_regression/rules_cells.csv,то же: медиана по 16 семействам
+truecov_frls_common-0.6,0.4166948151873406,results/icl_regression/rules_cells.csv,n/d = 10: f_rls эталона в семействе критерия
+threshold_07_common-0.6,0.2916863706311384,results/icl_regression/rules_cells.csv,"0,7 · f_rls эталона (Ан5)"
+truecov_frls_axes-100,0.5422350419390114,results/icl_regression/rules_cells.csv,n/d = 10: f_rls эталона в семействе критерия
+threshold_07_axes-100,0.37956452935730794,results/icl_regression/rules_cells.csv,"0,7 · f_rls эталона (Ан5)"
+truecov_frls_strong-4-30,0.45925379853323056,results/icl_regression/rules_cells.csv,n/d = 10: f_rls эталона в семействе критерия
+threshold_07_strong-4-30,0.32147765897326136,results/icl_regression/rules_cells.csv,"0,7 · f_rls эталона (Ан5)"
+keys_deltanet-340m_mean_share,0.3189478606787066,results/icl_regression/real_deltanet-340m_heads.csv,медиана mean_share по головам
+keys_deltanet-340m_axial,0.7466841692583308,results/icl_regression/real_deltanet-340m_heads.csv,медиана axial по головам
+keys_deltanet-340m_conc1,0.32025458185400657,results/icl_regression/real_deltanet-340m_heads.csv,медиана conc1 по головам
+keys_deltanet-340m_conc4,0.6954514186149967,results/icl_regression/real_deltanet-340m_heads.csv,медиана conc4 по головам
+keys_deltanet-340m_kappa,112953439.2432128,results/icl_regression/real_deltanet-340m_heads.csv,медиана kappa по головам
+keys_deltanet-340m_heads,192.0,results/icl_regression/real_deltanet-340m_heads.csv,число голов
+keys_qwen3.5-0.8b_mean_share,0.4131708063075292,results/icl_regression/real_qwen3.5-0.8b_heads.csv,медиана mean_share по головам
+keys_qwen3.5-0.8b_axial,0.4626309859396437,results/icl_regression/real_qwen3.5-0.8b_heads.csv,медиана axial по головам
+keys_qwen3.5-0.8b_conc1,0.2571903359478558,results/icl_regression/real_qwen3.5-0.8b_heads.csv,медиана conc1 по головам
+keys_qwen3.5-0.8b_conc4,0.5554096301127438,results/icl_regression/real_qwen3.5-0.8b_heads.csv,медиана conc4 по головам
+keys_qwen3.5-0.8b_kappa,477468.59625595843,results/icl_regression/real_qwen3.5-0.8b_heads.csv,медиана kappa по головам
+keys_qwen3.5-0.8b_heads,288.0,results/icl_regression/real_qwen3.5-0.8b_heads.csv,число голов
+keys_gdn-340m_mean_share,0.2447090005174952,results/icl_regression/real_gdn-340m_heads.csv,медиана mean_share по головам
+keys_gdn-340m_axial,0.3333791168191787,results/icl_regression/real_gdn-340m_heads.csv,медиана axial по головам
+keys_gdn-340m_conc1,0.2294992258853099,results/icl_regression/real_gdn-340m_heads.csv,медиана conc1 по головам
+keys_gdn-340m_conc4,0.48274256602700005,results/icl_regression/real_gdn-340m_heads.csv,медиана conc4 по головам
+keys_gdn-340m_kappa,20616745.303355932,results/icl_regression/real_gdn-340m_heads.csv,медиана kappa по головам
+keys_gdn-340m_heads,96.0,results/icl_regression/real_gdn-340m_heads.csv,число голов
+deltanet_common_k_gt09,19.0,results/precond_finetune/analysis/key_stats.csv,"голов с общей составляющей ключа > 0,9"
+deltanet_common_k_gt05,55.0,results/precond_finetune/analysis/key_stats.csv,"голов с общей составляющей ключа > 0,5"
+deltanet_common_q_gt07,151.0,results/precond_finetune/analysis/key_stats.csv,"голов, где запрос > 0,7 из общей составляющей"
+deltanet_common_q_median,0.81735,results/precond_finetune/analysis/key_stats.csv,медиана доли общей составляющей запроса
+dumps_diag_vs_delta_min,6.8,results/explore/precond.csv,"diag_vs_delta, все головы: минимум по моделям, %"
+dumps_diag_vs_delta_max,16.0,results/explore/precond.csv,"diag_vs_delta, все головы: максимум по моделям, %"
+dumps_dlr1_vs_delta_min,10.5,results/explore/precond.csv,"dlr1_vs_delta, все головы: минимум по моделям, %"
+dumps_dlr1_vs_delta_max,21.1,results/explore/precond.csv,"dlr1_vs_delta, все головы: максимум по моделям, %"
+dumps_full_vs_delta_min,20.0,results/explore/precond.csv,"full_vs_delta, все головы: минимум по моделям, %"
+dumps_full_vs_delta_max,39.5,results/explore/precond.csv,"full_vs_delta, все головы: максимум по моделям, %"
+dumps_rls_vs_delta_min,47.7,results/explore/precond.csv,"rls_vs_delta, все головы: минимум по моделям, %"
+dumps_rls_vs_delta_max,60.8,results/explore/precond.csv,"rls_vs_delta, все головы: максимум по моделям, %"
+dumps_dlr1_vs_diag_min,3.0,results/explore/precond.csv,"dlr1_vs_diag, все головы: минимум по моделям, %"
+dumps_dlr1_vs_diag_max,7.3,results/explore/precond.csv,"dlr1_vs_diag, все головы: максимум по моделям, %"
+dumps_dlr1_vs_eig1_min,0.3,results/explore/precond.csv,"dlr1_vs_eig1, все головы: минимум по моделям, %"
+dumps_dlr1_vs_eig1_max,0.6,results/explore/precond.csv,"dlr1_vs_eig1, все головы: максимум по моделям, %"
+dumps_linshare_rank1_gdn-340m,0.17299578059071732,results/explore/precond.csv,(Д15 − диагональ) / (точное направление − диагональ) по выигрышам самочтения
+dumps_linshare_eig16_gdn-340m,0.5021097046413503,results/explore/precond.csv,(16 главных направлений − диагональ) / (точное направление − диагональ)
+dumps_linshare_rank1_gdn-1.3b,0.17365269461077842,results/explore/precond.csv,(Д15 − диагональ) / (точное направление − диагональ) по выигрышам самочтения
+dumps_linshare_eig16_gdn-1.3b,0.35928143712574845,results/explore/precond.csv,(16 главных направлений − диагональ) / (точное направление − диагональ)
+dumps_linshare_rank1_gdn-340m-hybrid,0.21702127659574474,results/explore/precond.csv,(Д15 − диагональ) / (точное направление − диагональ) по выигрышам самочтения
+dumps_linshare_eig16_gdn-340m-hybrid,0.44680851063829785,results/explore/precond.csv,(16 главных направлений − диагональ) / (точное направление − диагональ)
+dumps_linshare_rank1_deltanet-340m,0.411214953271028,results/explore/precond.csv,(Д15 − диагональ) / (точное направление − диагональ) по выигрышам самочтения
+dumps_linshare_eig16_deltanet-340m,0.7663551401869159,results/explore/precond.csv,(16 главных направлений − диагональ) / (точное направление − диагональ)
+dumps_linshare_rank1_qwen3.5-0.8b,0.5984848484848485,results/explore/precond.csv,(Д15 − диагональ) / (точное направление − диагональ) по выигрышам самочтения
+dumps_linshare_eig16_qwen3.5-0.8b,0.9166666666666665,results/explore/precond.csv,(16 главных направлений − диагональ) / (точное направление − диагональ)
+dumps_mean_key_energy_gdn-340m,0.247,results/explore/precond.csv,доля квадрата нормы ключа у среднего ключа
+dumps_mean_key_energy_gdn-1.3b,0.177,results/explore/precond.csv,доля квадрата нормы ключа у среднего ключа
+dumps_mean_key_energy_gdn-340m-hybrid,0.211,results/explore/precond.csv,доля квадрата нормы ключа у среднего ключа
+dumps_mean_key_energy_deltanet-340m,0.341,results/explore/precond.csv,доля квадрата нормы ключа у среднего ключа
+dumps_mean_key_energy_qwen3.5-0.8b,0.422,results/explore/precond.csv,доля квадрата нормы ключа у среднего ключа
+lm_step0_first_delta,0.4586,results/lm_small/runs/delta-L6-d256-st6000-lr0.004-s42.json,"шаг слоя 0, позиции 0–256"
+lm_step0_last_delta,0.4567,results/lm_small/runs/delta-L6-d256-st6000-lr0.004-s42.json,"шаг слоя 0, позиции 1536–2047"
+lm_step0_first_diag_s,0.2264,results/lm_small/runs/diag_s-L6-d256-st6000-lr0.004-s42.json,"шаг слоя 0, позиции 0–256"
+lm_step0_last_diag_s,0.0174,results/lm_small/runs/diag_s-L6-d256-st6000-lr0.004-s42.json,"шаг слоя 0, позиции 1536–2047"
+lm_step0_first_diag_sf,0.2373,results/lm_small/runs/diag_sf-L6-d256-st6000-lr0.004-s42.json,"шаг слоя 0, позиции 0–256"
+lm_step0_last_diag_sf,0.0712,results/lm_small/runs/diag_sf-L6-d256-st6000-lr0.004-s42.json,"шаг слоя 0, позиции 1536–2047"
+lm_step0_first_dlr1_sf,0.2165,results/lm_small/runs/dlr1_sf-L6-d256-st6000-lr0.004-s42.json,"шаг слоя 0, позиции 0–256"
+lm_step0_last_dlr1_sf,0.0471,results/lm_small/runs/dlr1_sf-L6-d256-st6000-lr0.004-s42.json,"шаг слоя 0, позиции 1536–2047"
+lm_rare_tokens_share,0.005391080212738923,results/lm_small/criterion.csv,доля токенов «повтор с редкой парой»
+mqar_rls_n90_median,101.24,results/precond_mqar/summary.csv,медиана N90 точного РМНК по сидам
+mqar_delta_n90_median,69.95,results/precond_mqar/summary.csv,медиана N90 дельты по сидам
+mqar2_delta_n90_median,77.43,results/precond_mqar2/summary.csv,медиана N90 delta по сидам
+mqar2_diag_s_n90_median,83.51,results/precond_mqar2/summary.csv,медиана N90 diag_s по сидам
+mqar2_dlr1_s_n90_median,87.72,results/precond_mqar2/summary.csv,медиана N90 dlr1_s по сидам
+trained_gain_axes-100,5.063291139240506,results/icl_trained_v2/criterion.csv,1 / медиана отношения рисков по сидам
+trained_share_axes-100,0.5877,results/icl_trained_v2/criterion.csv,медиана доли пути по сидам
+trained_gain_strong-4-30,3.897116134060795,results/icl_trained_v2/criterion.csv,1 / медиана отношения рисков по сидам
+trained_share_strong-4-30,0.5464,results/icl_trained_v2/criterion.csv,медиана доли пути по сидам
+trained_gain_common-0.6,3.4940600978336827,results/icl_trained_v2_qkx/criterion.csv,1 / медиана отношения рисков по сидам
+trained_share_common-0.6,0.578,results/icl_trained_v2_qkx/criterion.csv,медиана доли пути по сидам
+bench_rls_over_delta_B16,3.0606271165177974,results/explore/bench_split.csv,"rls_chunk / delta_chunk, B = 16, видеокарта"
+bench_qr_over_rls_B16,12.466842976371556,results/explore/bench_split.csv,"rls_chunk_qr / rls_chunk, B = 16"
+bench_cg10_over_rls_B16,2.4311196008357068,results/explore/bench_split.csv,"cg10 / rls_chunk, B = 16"
+bench_rls_over_delta_B768,1.966363796204922,results/explore/bench_split.csv,"rls_chunk / delta_chunk, B = 768, видеокарта"
+bench_qr_over_rls_B768,23.548554521448168,results/explore/bench_split.csv,"rls_chunk_qr / rls_chunk, B = 768"
+bench_cg10_over_rls_B768,2.7948992667697463,results/explore/bench_split.csv,"cg10 / rls_chunk, B = 768"

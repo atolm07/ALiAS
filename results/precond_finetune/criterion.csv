@@ -1,0 +1,3 @@
+comparison,metric,item,value,ci_lo,ci_hi,passed
+dlr1n − delta,точность,п. 1,-0.0017,-0.0083,0.005,нет
+dlr1n / delta − 1,потери PG-19,п. 2,0.0,-4e-05,5e-05,да

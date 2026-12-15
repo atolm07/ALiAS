@@ -1,0 +1,2 @@
+source,sequences,tokens,blocks,d,lam,err_output,err_state,err_pinv
+"GDN 340M, слои 0 и 23, 2 текста",16,2048,32,256,0.001,1.9547885896641606e-05,5.911217878297587e-05,8.605063143016833e-06

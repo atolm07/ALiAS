@@ -1,0 +1,75 @@
+[11:03:24] до дообучения: точность 0.1817, потери PG-19 3.1895
+[11:03:35] веса: все веса: шаг 3.90e-02 нормы, между вариантами 0.020 шага, cos 0.9998
+[11:03:37] landscape orig дельта inf: 3.0720
+[11:03:39] landscape orig одинаковый λ 10.0: 3.0728
+[11:03:42] landscape orig одинаковый λ 3.0: 3.0791
+[11:03:44] landscape orig одинаковый λ 1.0: 3.2913
+[11:03:46] landscape orig одинаковый λ 0.3: 3.7229
+[11:03:48] landscape orig одинаковый λ 0.1: 3.9674
+[11:03:50] landscape delta дельта inf: 2.7549
+[11:03:52] landscape delta одинаковый λ 10.0: 2.7557
+[11:03:54] landscape delta одинаковый λ 3.0: 2.7609
+[11:03:56] landscape delta одинаковый λ 1.0: 2.9502
+[11:03:58] landscape delta одинаковый λ 0.3: 3.4492
+[11:04:00] landscape delta одинаковый λ 0.1: 3.7090
+[11:04:03] landscape dlr1n дельта inf: 2.7557
+[11:04:06] landscape dlr1n одинаковый λ 10.0: 2.7553
+[11:04:08] landscape dlr1n одинаковый λ 3.0: 2.7559
+[11:04:11] landscape dlr1n одинаковый λ 1.0: 2.8018
+[11:04:13] landscape dlr1n одинаковый λ 0.3: 3.4088
+[11:04:16] landscape dlr1n одинаковый λ 0.1: 3.6720
+[11:04:18] landscape dlr1n выученные λ × c 1.0: 2.7551
+[11:04:21] landscape dlr1n выученные λ × c 0.3: 2.7663
+[11:04:23] landscape dlr1n выученные λ × c 0.1: 3.2764
+[11:04:25] landscape dlr1n выученные λ × c 0.03: 3.6062
+[11:04:30] слои 0: rel_lam1 -0.01%, rel_lam0.3 +0.00%
+[11:04:33] слои 1: rel_lam1 +0.01%, rel_lam0.3 +0.04%
+[11:04:36] слои 2: rel_lam1 +0.01%, rel_lam0.3 +0.02%
+[11:04:39] слои 3: rel_lam1 +0.01%, rel_lam0.3 +0.03%
+[11:04:42] слои 4: rel_lam1 +0.04%, rel_lam0.3 +0.30%
+[11:04:45] слои 5: rel_lam1 -0.01%, rel_lam0.3 +0.00%
+[11:04:48] слои 6: rel_lam1 +0.06%, rel_lam0.3 +0.61%
+[11:04:51] слои 7: rel_lam1 +3.19%, rel_lam0.3 +11.62%
+[11:04:54] слои 8: rel_lam1 +0.07%, rel_lam0.3 +0.16%
+[11:04:57] слои 9: rel_lam1 -0.00%, rel_lam0.3 +0.01%
+[11:05:00] слои 10: rel_lam1 +0.00%, rel_lam0.3 +0.01%
+[11:05:03] слои 11: rel_lam1 -0.00%, rel_lam0.3 +0.01%
+[11:05:06] слои 12: rel_lam1 -0.00%, rel_lam0.3 +0.01%
+[11:05:09] слои 13: rel_lam1 -0.00%, rel_lam0.3 -0.00%
+[11:05:12] слои 14: rel_lam1 -0.01%, rel_lam0.3 +0.01%
+[11:05:15] слои 15: rel_lam1 +0.00%, rel_lam0.3 +0.01%
+[11:05:18] слои 16: rel_lam1 -0.01%, rel_lam0.3 +0.00%
+[11:05:21] слои 17: rel_lam1 +0.00%, rel_lam0.3 +0.00%
+[11:05:24] слои 18: rel_lam1 +0.00%, rel_lam0.3 +0.03%
+[11:05:27] слои 19: rel_lam1 +0.00%, rel_lam0.3 +0.02%
+[11:05:30] слои 20: rel_lam1 +0.01%, rel_lam0.3 +0.02%
+[11:05:33] слои 21: rel_lam1 -0.00%, rel_lam0.3 +0.01%
+[11:05:36] слои 22: rel_lam1 -0.01%, rel_lam0.3 -0.02%
+[11:05:39] слои 23: rel_lam1 +0.00%, rel_lam0.3 +0.00%
+[11:05:42] слои 0–7: rel_lam1 +6.56%, rel_lam0.3 +16.79%
+[11:05:45] слои 8–15: rel_lam1 +0.08%, rel_lam0.3 +0.27%
+[11:05:48] слои 16–23: rel_lam1 +0.01%, rel_lam0.3 +0.14%
+[11:14:00] слой 4, голова 0: +0.315%; common_k 0.873, common_q 0.916, cos_qk_mean 0.609, beta 0.228, next_cos 0.899, deff_centered 2.148
+[11:14:01] слой 4, голова 1: -0.002%; common_k 1.000, common_q 1.000, cos_qk_mean 0.000, beta 0.002, next_cos 1.000, deff_centered 7.342
+[11:14:03] слой 4, голова 2: -0.002%; common_k 0.289, common_q 0.796, cos_qk_mean -0.289, beta 0.548, next_cos 0.186, deff_centered 1.174
+[11:14:04] слой 4, голова 3: -0.006%; common_k 0.890, common_q 0.958, cos_qk_mean 0.008, beta 0.112, next_cos 0.880, deff_centered 1.276
+[11:14:06] слой 4, голова 4: -0.003%; common_k 0.035, common_q 0.705, cos_qk_mean 0.012, beta 0.234, next_cos 0.052, deff_centered 20.659
+[11:14:08] слой 4, голова 5: -0.006%; common_k 0.053, common_q 0.783, cos_qk_mean -0.098, beta 0.220, next_cos 0.071, deff_centered 12.643
+[11:14:09] слой 4, голова 6: -0.005%; common_k 1.000, common_q 0.960, cos_qk_mean 0.004, beta 0.129, next_cos 1.000, deff_centered 2.831
+[11:14:11] слой 4, голова 7: +0.001%; common_k 0.664, common_q 0.931, cos_qk_mean 0.076, beta 0.071, next_cos 0.662, deff_centered 8.835
+[11:14:12] слой 6, голова 0: +0.638%; common_k 0.741, common_q 0.872, cos_qk_mean 0.130, beta 0.313, next_cos 0.773, deff_centered 73.633
+[11:14:14] слой 6, голова 1: -0.008%; common_k 1.000, common_q 0.998, cos_qk_mean 0.001, beta 0.062, next_cos 1.000, deff_centered 1.419
+[11:14:15] слой 6, голова 2: -0.004%; common_k 0.423, common_q 0.953, cos_qk_mean -0.189, beta 0.516, next_cos 0.411, deff_centered 1.573
+[11:14:17] слой 6, голова 3: -0.002%; common_k 1.000, common_q 0.844, cos_qk_mean -0.246, beta 0.544, next_cos 1.000, deff_centered 7.962
+[11:14:19] слой 6, голова 4: -0.007%; common_k 0.312, common_q 0.783, cos_qk_mean -0.056, beta 0.086, next_cos 0.369, deff_centered 7.555
+[11:14:20] слой 6, голова 5: -0.010%; common_k 0.211, common_q 0.785, cos_qk_mean -0.047, beta 0.357, next_cos 0.250, deff_centered 7.092
+[11:14:22] слой 6, голова 6: -0.004%; common_k 0.335, common_q 0.697, cos_qk_mean -0.354, beta 0.376, next_cos 0.313, deff_centered 3.601
+[11:14:23] слой 6, голова 7: -0.005%; common_k 0.190, common_q 0.790, cos_qk_mean -0.125, beta 0.167, next_cos 0.264, deff_centered 9.494
+[11:14:25] слой 7, голова 0: +11.668%; common_k 0.067, common_q 0.560, cos_qk_mean 0.394, beta 0.720, next_cos 0.103, deff_centered 2.032
+[11:14:26] слой 7, голова 1: +0.003%; common_k 0.544, common_q 0.757, cos_qk_mean -0.012, beta 0.074, next_cos 0.581, deff_centered 7.238
+[11:14:28] слой 7, голова 2: -0.005%; common_k 0.398, common_q 0.642, cos_qk_mean 0.428, beta 0.272, next_cos 0.498, deff_centered 3.000
+[11:14:29] слой 7, голова 3: +0.002%; common_k 0.382, common_q 0.580, cos_qk_mean 0.275, beta 0.553, next_cos 0.345, deff_centered 2.652
+[11:14:30] слой 7, голова 4: -0.007%; common_k 0.383, common_q 0.890, cos_qk_mean 0.050, beta 0.683, next_cos 0.374, deff_centered 1.464
+[11:14:32] слой 7, голова 5: -0.013%; common_k 0.160, common_q 0.600, cos_qk_mean -0.257, beta 0.247, next_cos 0.198, deff_centered 5.394
+[11:14:33] слой 7, голова 6: -0.004%; common_k 0.068, common_q 0.410, cos_qk_mean -0.253, beta 0.424, next_cos 0.092, deff_centered 1.268
+[11:14:35] слой 7, голова 7: +0.004%; common_k 0.368, common_q 0.898, cos_qk_mean -0.192, beta 0.494, next_cos 0.348, deff_centered 1.309

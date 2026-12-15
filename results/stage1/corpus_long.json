@@ -1,0 +1,58 @@
+[
+ {
+  "id": "book00",
+  "kind": "book",
+  "source": "PG-19 test: K by Mary Roberts Rinehart @113362",
+  "chars": 60000,
+  "sha256": "2d63ca1d8a303b7b82956c18dde94ab679ba0f9754df2b442cab6afa2ed9c8f5"
+ },
+ {
+  "id": "book01",
+  "kind": "book",
+  "source": "PG-19 test: The Lawton Girl by Harold Frederic @207903",
+  "chars": 60000,
+  "sha256": "6c14a1ab52be0d8e60c012fb1169af7e173f2acffc609700b859343bb9768ce2"
+ },
+ {
+  "id": "book02",
+  "kind": "book",
+  "source": "PG-19 test: Dragon's blood by Henry Milner Rideout @85212",
+  "chars": 60000,
+  "sha256": "efeabfb539854be592049cc7737bdc28ee6a5e30ccffcb91fa7792a0e341ee89"
+ },
+ {
+  "id": "code00",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: dataclasses.py",
+  "chars": 60000,
+  "sha256": "d93c6ed0bde15dcd3c41d383615cb2caa42ea465f0b7e7fa607c2ec5b2ad0bb9"
+ },
+ {
+  "id": "code01",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: doctest.py",
+  "chars": 60000,
+  "sha256": "131f95239f963bc75b11ca7fa817d597dc98754aaa58c784f556df63f5788b52"
+ },
+ {
+  "id": "code02",
+  "kind": "code",
+  "source": "CPython 3.12 stdlib: inspect.py",
+  "chars": 60000,
+  "sha256": "ca61862c69a66dbf4d54a7f7816ab7d6e7423e4a1aa9c95a5fb7cbf8527e0fd9"
+ },
+ {
+  "id": "phone00",
+  "kind": "phone",
+  "source": "PG-19 test: A Treatise on Painting by Leonardo Da Vinci @140351 + справочник",
+  "chars": 23337,
+  "sha256": "694329d1d0d720c5586272bf2a6048db048647581ab41cf569d8f79591d933e5"
+ },
+ {
+  "id": "phone01",
+  "kind": "phone",
+  "source": "PG-19 test: The Life Of Thomas Paine Vol. II. (of II) by Moncure Daniel Conway @251689 + справочник",
+  "chars": 23420,
+  "sha256": "1f7198245dccc2222d23063fcdca7859df0acef5bc6a6e49753f6fbe123b617b"
+ }
+]

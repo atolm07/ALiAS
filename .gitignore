@@ -1,0 +1,25 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+idea/src/main.pdf
+idea/src/guide.pdf
+idea/src/report.pdf
+idea/src/anisotropy.pdf
+papers/*/build/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Выгрузки тензоров, чекпойнты, кэши моделей
+/data/
+.pytest_cache/
+# Не публикуются: внутренние разборы, материалы для оценки, исходники статей (публикуются только PDF)
+/idea/
+/plans_upgrade/
+/papers/anisotropy/
+/papers/cache/
+/papers/common/
+/papers/checks/
+*:Zone.Identifier
